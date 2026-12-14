@@ -1,7 +1,7 @@
 # Hi there<img src="https://user-images.githubusercontent.com/82110564/189553856-2e7f8f30-80b4-484f-bfaa-9e5eb10f24e5.gif" width="40"/>, I'm Mohamed  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="60"/>
 
 
-**Backend engineer with six years of hands-on experience since 2020, from independent freelance work to a full-time engineering role, building production backend systems.**
+**Backend engineer with 6+ years of hands-on experience across freelance and remote engineering roles, building production backend systems.**
 
 ### 🛠 Technical Stack
 * **Programming Languages:**  TypeScript, JavaScript, Go, PHP
